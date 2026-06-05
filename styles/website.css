@@ -1,0 +1,36 @@
+/* GitBook 自定义样式 */
+
+/* 全书色调：机械/工业风 */
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #c0392b;
+}
+
+.page-inner {
+    max-width: 850px;
+}
+
+/* 表格美化 */
+.markdown-section table {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.markdown-section table th {
+    background: #2c3e50;
+    color: #fff;
+}
+
+.markdown-section table tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+/* 块引用 */
+.markdown-section blockquote {
+    border-left-color: #c0392b;
+    background: #fef9f9;
+}
+
+/* TODO 标记高亮 */
+/* 可以在内容中用 <span class="todo"> 标记待补充区域 */
